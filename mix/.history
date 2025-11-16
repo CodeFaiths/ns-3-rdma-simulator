@@ -1,1 +1,17 @@
 date,id,ccmode,lbmode,cwh_tx_expiry_time,cwh_extra_reply_deadline,cwh_path_pause_time,cwh_extra_voq_flush_time,cwh_default_voq_waiting_time,pfc,irn,has_win,var_win,topo,bw,cdf,load,time
+10/17/25,200040537,1,0,1000,4,16,64,400,1,0,0,0,leaf_spine_128_100G_OS2,100,AliStorage2019,20,0.02
+./waf --run 'scratch/network-load-balance /root/ns-3.19/mix/output/200040537/config.txt' > /root/ns-3.19/mix/output/200040537/config.log 2>&1
+./waf --run 'scratch/network-load-balance' --command-template='gdb --args %s /root/ns-3.19/mix/output/200040537/config.txt'
+
+10/17/25,26425999,1,6,1000,4,16,64,400,1,0,0,0,leaf_spine_128_100G_OS2,100,AliStorage2019,20,0.02
+./waf --run 'scratch/network-load-balance /root/ns-3.19/mix/output/26425999/config.txt' > /root/ns-3.19/mix/output/26425999/config.log 2>&1
+./waf --run 'scratch/network-load-balance' --command-template='gdb --args %s /root/ns-3.19/mix/output/26425999/config.txt'
+
+10/17/25,879971052,1,3,1000,4,16,64,400,1,0,0,0,leaf_spine_128_100G_OS2,100,AliStorage2019,20,0.02
+./waf --run 'scratch/network-load-balance /root/ns-3.19/mix/output/879971052/config.txt' > /root/ns-3.19/mix/output/879971052/config.log 2>&1
+./waf --run 'scratch/network-load-balance' --command-template='gdb --args %s /root/ns-3.19/mix/output/879971052/config.txt'
+
+10/17/25,247141681,1,9,300,4,16,16,200,1,0,0,0,leaf_spine_128_100G_OS2,100,AliStorage2019,20,0.02
+./waf --run 'scratch/network-load-balance /root/ns-3.19/mix/output/247141681/config.txt' > /root/ns-3.19/mix/output/247141681/config.log 2>&1
+./waf --run 'scratch/network-load-balance' --command-template='gdb --args %s /root/ns-3.19/mix/output/247141681/config.txt'
+
